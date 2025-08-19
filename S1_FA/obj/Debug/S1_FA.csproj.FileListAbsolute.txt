@@ -1,0 +1,7 @@
+C:\Users\UPN\source\repos\S1_FA\S1_FA\bin\Debug\S1_FA.exe.config
+C:\Users\UPN\source\repos\S1_FA\S1_FA\bin\Debug\S1_FA.exe
+C:\Users\UPN\source\repos\S1_FA\S1_FA\bin\Debug\S1_FA.pdb
+C:\Users\UPN\source\repos\S1_FA\S1_FA\obj\Debug\S1_FA.csproj.AssemblyReference.cache
+C:\Users\UPN\source\repos\S1_FA\S1_FA\obj\Debug\S1_FA.csproj.CoreCompileInputs.cache
+C:\Users\UPN\source\repos\S1_FA\S1_FA\obj\Debug\S1_FA.exe
+C:\Users\UPN\source\repos\S1_FA\S1_FA\obj\Debug\S1_FA.pdb
